@@ -3053,3 +3053,6 @@
 2026-11-29 16:35:19,775 - INFO - Using default current date: 29112026
 2026-11-29 16:35:19,775 - INFO - Trying url: https://eru.gov.cz/seznam-drzitelu-licenci-uznani-opravneni-podnikat-ke-dni-29112026
 2026-11-29 16:35:20,302 - ERROR - Hlavni proces selhal: HTTP Error 404: Not Found
+2026-11-30 20:36:04,528 - INFO - Using default current date: 30112026
+2026-11-30 20:36:04,528 - INFO - Trying url: https://eru.gov.cz/seznam-drzitelu-licenci-uznani-opravneni-podnikat-ke-dni-30112026
+2026-11-30 20:36:05,174 - ERROR - Hlavni proces selhal: HTTP Error 404: Not Found
